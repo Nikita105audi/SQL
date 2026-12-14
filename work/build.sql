@@ -1,6 +1,4 @@
--- ОП.08 · Проект «Библиотека» · SQLite
--- Пересоздаёт базу с нуля; безопасно запускать повторно.
--- Запуск: sqlite3 library.db < build.sql
+
 PRAGMA foreign_keys = ON;
 
 DROP VIEW IF EXISTS v_reader_form;
